@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Carousel</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+      }
+
+      .hero {
+        height: 100vh;
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* Carousel Slides */
+      .slides {
+        display: flex;
+        width: 400%;
+        height: 100%;
+        animation: slide 16s infinite;
+      }
+
+      .slide {
+        width: 100%;
+        height: 100%;
+        flex-shrink: 0;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+      }
+
+      /* Dark overlay */
+      .slide::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6));
+      }
+
+      /* Your 4 tech images */
+      .slide1 {
+        background-image: url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+      }
+
+      .slide2 {
+        background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+      }
+
+      .slide3 {
+        background-image: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c");
+      }
+
+      .slide4 {
+        background-image: url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d");
+      }
+
+      /* Text */
+      .content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: white;
+      }
+
+      .gradient-text {
+        background: linear-gradient(90deg, #00bfff, #4f4feb);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 50px;
+      }
+
+      /* Animation */
+      @keyframes slide {
+        0% {
+          transform: translateX(0);
+        }
+        25% {
+          transform: translateX(0);
+        }
+
+        30% {
+          transform: translateX(-100%);
+        }
+        50% {
+          transform: translateX(-100%);
+        }
+
+        55% {
+          transform: translateX(-200%);
+        }
+        75% {
+          transform: translateX(-200%);
+        }
+
+        80% {
+          transform: translateX(-300%);
+        }
+        100% {
+          transform: translateX(-300%);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="hero">
+      <div class="slides">
+        <div class="slide slide1"></div>
+        <div class="slide slide2"></div>
+        <div class="slide slide3"></div>
+        <div class="slide slide4"></div>
+      </div>
+
+      <div class="content">
+        <h1 class="gradient-text">Tech Innovation</h1>
+        <p>Powering the future with technology</p>
+      </div>
+    </div>
+  </body>
+</html>

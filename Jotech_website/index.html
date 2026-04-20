@@ -1,330 +1,384 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>JoTech Limited</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JoTech Limited</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Poppins', sans-serif;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: linear-gradient(135deg, #0a0f2c, #050816);
-      color: white;
-    }
-
-    /* NAV */
-    nav {
-      display: flex;
-      justify-content: space-between;
-      padding: 20px 60px;
-      background: rgba(13,19,53,0.6);
-      backdrop-filter: blur(10px);
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-
-    nav h1 {
-      color: #00bfff;
-    }
-
-    nav ul {
-      display: flex;
-      list-style: none;
-    }
-
-    nav ul li {
-      margin-left: 25px;
-    }
-
-    nav ul li a {
-      color: white;
-      text-decoration: none;
-    }
-
-    nav ul li a:hover {
-      color: #00bfff;
-    }
-
-    /* HERO */
-    .hero {
-      height: 90vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-
-      background:
-        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
-        url("https://images.unsplash.com/photo-1518770660439-4636190af475");
-
-      background-size: cover;
-      background-position: center;
-    }
-
-    .gradient-text {
-      background: linear-gradient(90deg, #00bfff, #4f4feb);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      font-size: 50px;
-    }
-
-    .hero div {
-      animation: float 3s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0% { transform: translateY(0); }
-      50% { transform: translateY(-15px); }
-      100% { transform: translateY(0); }
-    }
-
-    .btn {
-      padding: 12px 30px;
-      background: linear-gradient(135deg, #00bfff, #4f4feb);
-      border: none;
-      border-radius: 30px;
-      color: white;
-      cursor: pointer;
-      margin-top: 15px;
-    }
-
-    .btn:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 0 20px rgba(0,191,255,0.7);
-    }
-
-    section {
-      padding: 80px 60px;
-      text-align: center;
-    }
-
-    /* STATS */
-    .stats {
-      display: flex;
-      justify-content: space-around;
-      padding: 50px;
-    }
-
-    .stats h2 {
-      color: #00bfff;
-      font-size: 40px;
-    }
-
-    /* SERVICES */
-    .services {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .service-box {
-      background: rgba(255,255,255,0.05);
-      backdrop-filter: blur(10px);
-      padding: 25px;
-      margin: 15px;
-      width: 250px;
-      border-radius: 15px;
-      transition: 0.3s;
-    }
-
-    .service-box:hover {
-      transform: translateY(-10px);
-    }
-
-    /* TEAM */
-    .team {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-
-    .member {
-      background: rgba(255,255,255,0.05);
-      padding: 15px;
-      border-radius: 15px;
-      width: 180px;
-    }
-
-    .member img {
-      width: 100%;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 10px;
-    }
-
-  
-    #partner {
-      background: rgba(255,255,255,0.03);
-      border-radius: 20px;
-      margin: 40px;
-    }
-
-    
-    .portfolio {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .portfolio img {
-      width: 300px;
-      margin: 10px;
-      border-radius: 10px;
-      transition: 0.3s;
-    }
-
-    .portfolio img:hover {
-      transform: scale(1.05);
-    }
-
-  
-    form {
-      max-width: 500px;
-      margin: auto;
-    }
-
-    input, textarea {
-      width: 100%;
-      padding: 12px;
-      margin: 10px 0;
-      border-radius: 8px;
-      border: none;
-    }
-
-    #contact {
-      background: rgba(255,255,255,0.03);
-      border-radius: 20px;
-      margin: 40px;
-      padding: 60px 20px;
-    }
-
-    footer {
-      background: rgba(13,19,53,0.7);
-      padding: 20px;
-      text-align: center;
-    }
-
-    @media (max-width: 768px) {
-      nav {
-        flex-direction: column;
-        align-items: center;
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
       }
 
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: linear-gradient(135deg, #0a0f2c, #050816);
+        color: white;
+      }
+
+      /* NAV */
+      nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 60px;
+        background: rgba(13, 19, 53, 0.6);
+        backdrop-filter: blur(10px);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      nav h1 {
+        color: #00bfff;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin-left: 25px;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+      }
+
+      nav ul li a:hover {
+        color: #00bfff;
+      }
+
+      /* SEARCH BAR */
+      .search-section {
+        padding: 20px;
+        text-align: center;
+        background: white;
+      }
+
+      .search-section input {
+        width: 60%;
+        padding: 12px;
+        border-radius: 30px;
+        border: 1px solid #c9bbbb;
+        outline: none;
+      }
+
+      /* HERO */
+      .hero {
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+
+        background-size: cover;
+        background-position: center;
+      }
+
+      .gradient-text {
+        background: linear-gradient(90deg, #00bfff, #4f4feb);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 50px;
+      }
+
+      .hero div {
+        animation: float 3s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      .btn {
+        padding: 12px 30px;
+        background: linear-gradient(135deg, #00bfff, #4f4feb);
+        border: none;
+        border-radius: 30px;
+        color: white;
+        cursor: pointer;
+        margin-top: 15px;
+      }
+
+      .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 0 20px rgba(0, 191, 255, 0.7);
+      }
+
+      section {
+        padding: 80px 60px;
+        text-align: center;
+      }
+
+      /* STATS */
       .stats {
-        flex-direction: column;
+        display: flex;
+        justify-content: space-around;
+        padding: 50px;
+      }
+
+      .stats h2 {
+        color: #00bfff;
+        font-size: 40px;
+      }
+
+      /* SERVICES */
+      .services {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .service-box {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        padding: 25px;
+        margin: 15px;
+        width: 250px;
+        border-radius: 15px;
+        transition: 0.3s;
+      }
+
+      .service-box:hover {
+        transform: translateY(-10px);
+      }
+
+      /* TEAM */
+      .team {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 20px;
       }
-    }
-  </style>
-</head>
 
-<body>
+      .member {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 15px;
+        border-radius: 15px;
+        width: 180px;
+      }
 
-  <nav>
-    <h1>JoTech</h1>
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><<a href="partner.html">Partner</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#portfolio">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+      .member img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
 
- 
-  <div class="hero">
-    <div>
-      <h2 class="gradient-text">We Build Future Technology</h2>
-      <p>We make life easier through technology.</p>
-      <button class="btn" onclick="location.href='#contact'">Get Started</button>
+      #partner {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        margin: 40px;
+      }
+
+      .portfolio {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .portfolio img {
+        width: 300px;
+        margin: 10px;
+        border-radius: 10px;
+        transition: 0.3s;
+      }
+
+      .portfolio img:hover {
+        transform: scale(1.05);
+      }
+
+      form {
+        max-width: 500px;
+        margin: auto;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: none;
+      }
+
+      #contact {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 20px;
+        margin: 40px;
+        padding: 60px 20px;
+      }
+
+      footer {
+        background: rgba(13, 19, 53, 0.7);
+        padding: 20px;
+        text-align: center;
+      }
+
+      @media (max-width: 768px) {
+        nav {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .stats {
+          flex-direction: column;
+          gap: 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <h1>JoTech</h1>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><<a href="partner.html">Partner</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search services or projects..."
+      />
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </section>
+
+    <div class="hero">
+      <div>
+        <h2 class="gradient-text">We Build Future Technology</h2>
+        <p>We make life easier through technology.</p>
+        <button class="btn" onclick="location.href = '#contact'">
+          Get Started
+        </button>
+      </div>
     </div>
-  </div>
 
-  <section class="stats">
-    <div><h2>3+</h2><p>Projects</p></div>
-    <div><h2>10+</h2><p>Clients</p></div>
-    <div><h2>24/7</h2><p>Support</p></div>
-  </section>
+    <section class="stats">
+      <div>
+        <h2>3+</h2>
+        <p>Projects</p>
+      </div>
+      <div>
+        <h2>10+</h2>
+        <p>Clients</p>
+      </div>
+      <div>
+        <h2>24/7</h2>
+        <p>Support</p>
+      </div>
+    </section>
 
-  
-  <section id="about">
-    <h2>About Us</h2>
-    <p>
-      Jotech is an IT company focused on building smart platforms for education, transportation, healthcare, and web development.
-    </p>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Jotech is an IT company focused on building smart platforms for
+        education, transportation, healthcare, and web development.
+      </p>
 
-    <h2>Our Team</h2>
-    <div class="team">
-        <div class="member"><img src="Mr James.jpeg"><p>James Oyelayo</p></div>
-        <div class="member"><img src="Mrs Janet.png"><p>Janet Oyelayo</p></div>
-        <div class="member"><img src="Miss Deborah.jpeg"><p>Deborah Ikhile</p></div>
-      <div class="member"><img src="image4.jpg"><p>Tobi Oyelayo</p></div>
-      <div class="member"><img src="Miss Elizabeth.jpeg"><p>Elizabeth Ikhile</p></div>
-    </div>
-  </section>
+      <h2>Our Team</h2>
+      <div class="team">
+        <div class="member">
+          <img src="Mr James.jpeg" />
+          <p>James Oyelayo</p>
+        </div>
+        <div class="member">
+          <img src="Mrs Janet.png" />
+          <p>Janet Oyelayo</p>
+        </div>
+        <div class="member">
+          <img src="Miss Deborah.jpeg" />
+          <p>Deborah Ikhile</p>
+        </div>
+        <div class="member">
+          <img src="Mr Tobi.jpeg" />
+          <p>Tobi Oyelayo</p>
+        </div>
+        <div class="member">
+          <img src="Miss Elizabeth.jpeg" />
+          <p>Elizabeth Ikhile</p>
+        </div>
+      </div>
+    </section>
 
-  <!-- PARTNER -->
-  <section id="partner">
-    <h2>Partner With Us</h2>
-    <p>
-      Work with JoTech to deliver powerful digital solutions for education, transport, healthcare, and more.
-    </p>
-    <button class="btn">Become a Partner</button>
-  </section>
+    <!-- PARTNER -->
+    <section id="partner">
+      <h2>Partner With Us</h2>
+      <p>
+        Work with JoTech to deliver powerful digital solutions for education,
+        transport, healthcare, and more.
+      </p>
+      <button class="btn">Become a Partner</button>
+    </section>
 
-  
-  <section id="services">
-    <h2>Our Services</h2>
-    <div class="services">
-      <div class="service-box"><h3>🚀 Building Websites</h3></div>
-      <div class="service-box"><h3>🎓 Jotech Edu</h3></div>
-      <div class="service-box"><h3>🚗 Jotech Go</h3></div>
-      <div class="service-box"><h3>🏥 Jotech Health</h3></div>
-      <div class="service-box"><h3>🔐 Cyber Security</h3></div>
-      <div class="service-box"><h3>💡 Digital Solutions</h3></div>
-    </div>
-  </section>
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="service-box"><h3>🚀 Building Websites</h3></div>
+        <div class="service-box"><h3>🎓 Jotech Edu</h3></div>
+        <div class="service-box"><h3>🚗 Jotech Go</h3></div>
+        <div class="service-box"><h3>🏥 Jotech Health</h3></div>
+        <div class="service-box"><h3>🔐 Cyber Security</h3></div>
+        <div class="service-box"><h3>💡 Digital Solutions</h3></div>
+      </div>
+    </section>
 
-  
-  <section id="portfolio">
-    <h2>Our Projects</h2>
-    <div class="portfolio">
-      <img src="Jotech Edu.png">
-      <img src="Jotech Go.png">
-      <img src="https://images.unsplash.com/photo-1508317469940-e3de49ba902e">
-    </div>
-  </section>
+    <section id="portfolio">
+      <h2>Our Projects</h2>
+      <div class="portfolio">
+        <img src="Jotech Edu.png" />
+        <img src="Jotech Go.png" />
+        <img
+          src="https://images.unsplash.com/photo-1508317469940-e3de49ba902e"
+        />
+      </div>
+    </section>
 
-  
-  <section id="contact">
-    <h2>Contact Us</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Email" required>
-      <textarea placeholder="Message"></textarea>
-      <button class="btn">Send Message</button>
-    </form>
-  </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Message"></textarea>
+        <button class="btn">Send Message</button>
+      </form>
+    </section>
 
-  
-  <footer>
-    <p>© 2026 JoTech | All Rights Reserved</p>
-  </footer>
-
-</body>
+    <footer>
+      <p>© 2026 JoTech | All Rights Reserved</p>
+    </footer>
+  </body>
 </html>
